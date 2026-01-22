@@ -1,0 +1,18 @@
+﻿Produci un JSON valido che rispetti ESATTAMENTE questo schema. Tutto in italiano:
+{
+  "title": string,
+  "outline": [string],
+  "key_points": [string],
+  "definitions": [{"term": string, "definition": string}],
+  "tables": [{"caption": string, "headers": [string], "rows": [[string]]}],
+  "questions": [string]
+}
+
+Vincoli:
+- Nessun testo fuori dal JSON.
+- Titolo breve e informativo.
+- Outline con 5-12 punti, frasi concise.
+- Key points con 5-10 punti.
+- Definizioni solo se necessarie.
+- Tabelle solo quando migliorano davvero la comprensione.
+- Domande di ripasso (3-8).

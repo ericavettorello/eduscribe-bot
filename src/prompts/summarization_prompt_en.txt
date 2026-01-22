@@ -1,0 +1,18 @@
+Produce a valid JSON that matches EXACTLY this schema. Everything in English:
+{
+  "title": string,
+  "outline": [string],
+  "key_points": [string],
+  "definitions": [{"term": string, "definition": string}],
+  "tables": [{"caption": string, "headers": [string], "rows": [[string]]}],
+  "questions": [string]
+}
+
+Constraints:
+- No text outside the JSON.
+- Short, informative title.
+- Outline: 5-12 concise points.
+- Key points: 5-10 items.
+- Definitions only if needed.
+- Tables only when they truly improve understanding.
+- Review questions: 3-8.

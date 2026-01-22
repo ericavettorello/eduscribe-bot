@@ -1,0 +1,2 @@
+ALTER TABLE lectures
+  ADD COLUMN IF NOT EXISTS error_step VARCHAR(64);

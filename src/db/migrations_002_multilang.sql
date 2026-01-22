@@ -1,0 +1,8 @@
+ALTER TABLE users ADD COLUMN IF NOT EXISTS lang_mode VARCHAR(16) DEFAULT 'auto';
+
+ALTER TABLE lecture_artifacts
+  ADD COLUMN IF NOT EXISTS transcript_json JSONB,
+  ADD COLUMN IF NOT EXISTS summary_json JSONB;
+
+ALTER TABLE lecture_artifacts
+  ALTER COLUMN path DROP NOT NULL;
